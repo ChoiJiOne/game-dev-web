@@ -15,7 +15,13 @@
     <h1>작은 실험, 새로운 플레이.</h1>
     <p id="status" role="status">접근 키가 포함된 초대 링크로 열어 주세요.</p>
     <nav id="games" aria-label="게임 목록"></nav>
-    <iframe id="player" title="게임 실행 화면" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen" hidden></iframe>
+    <section id="stage" aria-label="게임 화면" hidden>
+      <div id="toolbar">
+        <span id="playing"></span>
+        <button id="fullscreen" type="button">전체 화면</button>
+      </div>
+      <iframe id="player" title="게임 실행 화면" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen"></iframe>
+    </section>
   </main>
 </body>
 </html>
