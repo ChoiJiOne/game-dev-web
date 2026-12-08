@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' blob:; style-src 'self' 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; connect-src 'self'; frame-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Game experiments</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">GAME EXPERIMENTS</p>
+    <h1>작은 실험, 새로운 플레이.</h1>
+    <p id="status" role="status">접근 키가 포함된 초대 링크로 열어 주세요.</p>
+    <nav id="games" aria-label="게임 목록"></nav>
+    <iframe id="player" title="게임 실행 화면" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen" hidden></iframe>
+  </main>
+</body>
+</html>
